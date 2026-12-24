@@ -1,21 +1,46 @@
 # 🔎 AI Research Agent
 
-A single-agent app that searches the web and writes a research report on any topic.
+An AI-powered app that searches the web and writes a research report on any topic in minutes.
+
+**🚀 Live App:** [Click here](https://your-app-link.streamlit.app)
 
 ## Screenshot
 ![App screenshot](screenshot.png)
 
-## Tech stack
-- CrewAI (agent)
-- Groq `openai/gpt-oss-120b` (LLM)
-- DuckDuckGo search via `ddgs` (free, no key)
-- Streamlit (web app)
+## Features
+- Single AI agent built with CrewAI
+- Free web search using DuckDuckGo
+- Structured report with summary, key findings and future outlook
+- Shows the sources it searched
+- Download the report as a Markdown file
 
-## Deploy on Streamlit Community Cloud
-1. Create a free API key at https://console.groq.com/keys
-2. Go to https://share.streamlit.io and create an app from this repository.
-3. Set the main file to `app.py` and Python to 3.12 (Advanced settings).
-4. Add this in Secrets: `GROQ_API_KEY = "your-key"`
+## How It Works
+1. You enter a research topic.
+2. The agent searches the web.
+3. The language model reads the search results.
+4. It writes a report that you can read and download.
 
-## Note
-AI can make mistakes. Check important facts against the sources.
+## Tech Stack
+| Tool | Purpose |
+|---|---|
+| CrewAI | AI agent framework |
+| Groq (`openai/gpt-oss-120b`) | Language model |
+| DuckDuckGo (`ddgs`) | Web search |
+| Streamlit | Web interface |
+
+## Project Structure
+```
+ai-research-agent/
+├── app.py
+├── requirements.txt
+├── README.md
+└── screenshot.png
+```
+
+## Deploy on Streamlit Cloud
+1. Get a free API key from [Groq Console](https://console.groq.com/keys).
+2. Create a new app on [Streamlit Cloud](https://share.streamlit.io) from this repository.
+3. Set the main file to `app.py` and Python to 3.12.
+4. Add `GROQ_API_KEY = "your-key"` in Secrets.
+
+
